@@ -5,8 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cervelo - Quiz</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz-style.css">
 </head>
 <body>
+
+    <div class="phone-wrapper">
+
+
     <div class="quiz-container">
         <!-- Top bar -->
         <div class="top-bar">
@@ -107,29 +112,31 @@
         <!-- Quiz completed -->
         <div class="quiz-completed" id="quiz-completed" style="display: none;">
             <div class="completion-animation">
-                <div class="brain-trophy">🏆</div>
+                <div class="brain-trophy">
+                    <img src="./assets/images/logo-card3.png" alt="">
+                </div>
                 <h1>Quiz terminé!</h1>
                 <div class="final-score">
-                    <span class="score-number" id="final-score">85%</span>
-                    <span class="score-label">Score final</span>
+                    <!-- <span class="score-number" id="final-score">85%</span>
+                    <span class="score-label">Score final</span> -->
                 </div>
                 <div class="performance-message" id="performance-message">
-                    Excellent travail! Continue comme ça!
+                    Entraînement réussi !
                 </div>
             </div>
 
             <div class="quiz-stats">
                 <div class="stat-item">
                     <span class="stat-value" id="correct-answers">17</span>
-                    <span class="stat-label">Réponses correctes</span>
+                    <!-- <span class="stat-label">Réponses correctes</span> -->
                 </div>
                 <div class="stat-item">
                     <span class="stat-value" id="time-taken">8:42</span>
-                    <span class="stat-label">Temps total</span>
+                    <!-- <span class="stat-label">Temps total</span> -->
                 </div>
                 <div class="stat-item">
                     <span class="stat-value" id="accuracy">85%</span>
-                    <span class="stat-label">Précision</span>
+                    <!-- <span class="stat-label">Précision</span> -->
                 </div>
             </div>
 
@@ -138,6 +145,11 @@
                 <button class="btn-primary" onclick="goToResults()">Voir les résultats</button>
             </div>
         </div>
+    </div>
+
+
+
+
     </div>
 
     <script src="js/script.js"></script>

@@ -1,0 +1,188 @@
+
+/* Login styles */
+.login-container {
+    min-height: 100vh;
+    background: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-icons {
+    display: flex;
+    gap: 5px;
+}
+
+.login-header {
+    background: linear-gradient(135deg, #E9D5FF 0%, #DDD6FE 100%);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 0 0 30px 30px;
+}
+
+.login-header .brain-illustration {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+}
+
+.login-header h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.login-header p {
+    color: #666;
+    font-size: 1rem;
+}
+
+.login-form {
+    padding: 40px 20px;
+    max-width: 350px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.form-links {
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+.forgot-password {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-password:hover {
+    color: #8B5CF6;
+}
+
+.btn-login {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.btn-login:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+.signup-link {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #8B5CF6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.phone-wrapper {
+    width: 400px; 
+    height: 712px;
+    background: white;
+    border: 12px solid #1a1a1a;
+    border-radius: 45px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Le Notch (petit haut-parleur/caméra en haut) */
+/* .phone-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 25px;
+    background: #1a1a1a;
+    border-radius: 0 0 20px 20px;
+    z-index: 101;
+} */
+
+
+.login-container {
+    height: 100%; /* Prend toute la hauteur interne du téléphone */
+    overflow-y: auto;
+    scrollbar-width: none;
+    background: white;
+}
+
+/* On ajoute un padding en haut pour que le titre ne soit pas collé au Notch */
+.login-header {
+    background: linear-gradient(135deg, #E9D5FF 0%, #DDD6FE 100%);
+    padding: 60px 20px 40px 20px; /* Plus d'espace en haut */
+    text-align: center;
+    border-radius: 0 0 30px 30px;
+}
+
+.login-form {
+    padding: 30px 25px; /* Un peu plus serré sur les côtés pour mobile */
+    width: 100%;
+    margin: 0; /* Plus besoin du auto car on est contraint par le wrapper */
+}
+
+/* Un petit détail pour le bas du téléphone */
+.login-container::after {
+    content: "";
+    display: block;
+    height: 30px; /* Espace de sécurité en bas pour l'arrondi du téléphone */
+}
+
+

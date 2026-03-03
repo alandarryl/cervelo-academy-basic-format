@@ -1,0 +1,351 @@
+
+/* Home styles */
+.home-container {
+    min-height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #1A1A1A;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.top-bar h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notification-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.profile-mini {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    background: #83E5EE;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    padding-bottom: 80px;
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome-section h1 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.welcome-section p {
+    color: #666;
+    font-size: 1rem;
+}
+
+.ai-input-section {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.ai-input-section h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.file-input-container {
+    margin-bottom: 15px;
+}
+
+.file-input-label {
+    display: block;
+    border: 2px dashed #ddd;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.file-input-label:hover {
+    border-color: #8B5CF6;
+    background: #f9fafb;
+}
+
+.file-input-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.upload-icon {
+    font-size: 40px;
+}
+
+.upload-text {
+    font-weight: 600;
+    color: #333;
+}
+
+.upload-hint {
+    font-size: 12px;
+    color: #666;
+}
+
+.btn-analyze {
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-analyze:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
+}
+
+.courses-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.course-section h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.course-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 45px;
+}
+
+
+.course-card {
+    background: #E5CBFF;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    height: 170px;
+}
+
+.course-card .fleche{
+    position: absolute;
+    left: 280px;
+    top: 100px;
+    background-color: #FAFAFA80;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.course-cards .course-card:nth-child(1){
+    background: #E5CBFF;
+}
+
+.course-cards .course-card:nth-child(2){
+    background: #C8D5FF;
+}
+
+.course-cards .course-card:nth-child(3){
+    background: #F2FAAA;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.image-icon{
+    width: 100px;
+    position: absolute;
+    top: -40px;
+    left: 250px;
+}
+
+.image-icon img{
+    width: 100%;
+}
+
+.course-card h4 {
+    margin-bottom: 5px;
+    background-color: #FAFAFA;
+    color: #333;
+    padding: 14px;
+    max-width: 155px;
+    border-radius: 100px;
+}
+
+.course-card:nth-child(1) h4{
+    width: 70px;
+}
+
+.course-card:nth-child(3) h4{
+    width: 70px;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.course-card .progress-bar {
+    margin-bottom: 5px;
+}
+
+.progress-text {
+    font-size: 12px;
+    color: #666;
+}
+
+.bottom-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0;
+    background: #1A1A1A;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+.bottom-bar .nav-icon:hover svg{
+    color: #1A1A1A;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.nav-item:hover {
+    background: #f5f5f5;
+}
+
+.nav-item.active {
+    color: #8B5CF6;
+}
+
+.nav-icon {
+    font-size: 20px;
+}
+
+.nav-label {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+
+/* Centrer le téléphone sur l'écran de l'ordinateur */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.phone-wrapper {
+    width: 440px; /* Largeur standard iPhone */
+    height: 812px; /* Hauteur standard iPhone */
+    background: white;
+    border: 12px solid #1a1a1a; /* Cadre du téléphone */
+    border-radius: 45px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+    overflow: hidden; /* Important pour que rien ne dépasse des bords arrondis */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-container {
+    flex: 1;
+    overflow-y: auto; /* Permet de scroller à l'intérieur du téléphone */
+    display: flex;
+    flex-direction: column;
+    background: #f8f9fa;
+    /* Cacher la scrollbar pour faire plus "app" */
+    scrollbar-width: none; 
+}
+
+.home-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+.top-bar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    /* On réduit un peu le padding pour le petit écran */
+    padding: 15px; 
+}
+
+.bottom-bar {
+    position: absolute; /* Fixé au bas du wrapper téléphone uniquement */
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #1A1A1A;
+    border-radius: 0 0 33px 33px; /* Épouse l'arrondi du bas du cadre */
+    padding: 15px 0 25px 0; /* Plus de padding en bas pour simuler la zone "home bar" d'iPhone */
+}
+

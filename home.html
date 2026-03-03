@@ -5,32 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cervelo - Accueil</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home-style.css">
 </head>
 <body>
+
+    <div class="phone-wrapper"> <div class="home-container">
+
+
     <div class="home-container">
+        
         <!-- Top bar -->
         <div class="top-bar">
-            <div class="top-bar-left">
-                <h2>Cervelo</h2>
-            </div>
-            <div class="top-bar-right">
-                <span class="notification-icon">🔔</span>
+
+        <div class="top-bar-left">
+                <!-- <span class="notification-icon">🔔</span> -->
                 <div class="profile-mini">
-                    <img src="assets/images/profile-placeholder.png" alt="Profile" class="profile-img">
+                    <img src="assets/images/profile-pic.png" alt="Profile" class="profile-img">
+                </div>
+
+
+        </div>
+
+            <div class="top-bar-right">
+                <!-- <h2>Cervelo</h2> -->
+                <div class="progress-bar">
+                    <div class="progress" style="width: 60%"></div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 60%"></div>
                 </div>
             </div>
+            
         </div>
 
         <!-- Main content -->
         <div class="main-content">
             <!-- Welcome section -->
             <div class="welcome-section">
-                <h1>Bonjour, Étudiant!</h1>
-                <p>Prêt à entraîner ton cerveau aujourd'hui?</p>
+                <h1>Mes cours</h1>
             </div>
 
+
+
             <!-- AI Input Section -->
-            <div class="ai-input-section">
+            <div style="display: none;" class="ai-input-section">
                 <h3>🤖 Analyse IA</h3>
                 <div class="file-input-container">
                     <input type="file" id="ai-file-input" accept=".pdf,.doc,.docx,.txt" style="display: none;">
@@ -51,99 +69,102 @@
                 <div class="course-section">
                     <h3>📐 Mathématiques</h3>
                     <div class="course-cards">
-                        <div class="course-card" onclick="goToCourse('math-algebra')">
-                            <div class="card-icon">📊</div>
-                            <h4>Algèbre</h4>
-                            <p>Équations et fonctions</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 75%"></div>
+                        <div class="course-card" onclick="goToQuiz()">
+                            <!-- <div class="card-icon">📊</div> -->
+                            <h4>Quizz</h4>
+                            <p>Révise rapidement les notions essentielles et renforce ta mémoire</p>
+                            <div class="image-icon">
+                                <img src="./assets/images/logo-card1.png" alt="">
                             </div>
-                            <span class="progress-text">75% complété</span>
+                            <div class="fleche">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.5 17.4167L17.4166 5.5M17.4166 5.5V16.94M17.4166 5.5H5.97667" stroke="#1A1A1A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
                         </div>
                         <div class="course-card" onclick="goToCourse('math-geometry')">
-                            <div class="card-icon">📐</div>
-                            <h4>Géométrie</h4>
+                            <!-- <div class="card-icon">📐</div> -->
+                            <h4>Importe ton pdf</h4>
+                            <p>Importe ton PDF et commence à réviser efficacement</p>
+                            <div class="image-icon">
+                                <img src="./assets/images/logo-card2.png" alt="">
+                            </div>
+                            <div class="fleche">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.5 17.4167L17.4166 5.5M17.4166 5.5V16.94M17.4166 5.5H5.97667" stroke="#1A1A1A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="course-card" onclick="goToCourse('math-geometry')">
+                            <!-- <div class="card-icon">📐</div> -->
+                            <h4>Cours</h4>
                             <p>Formes et espaces</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 45%"></div>
+                            <div class="image-icon">
+                                <img src="./assets/images/logo-card3.png" alt="">
                             </div>
-                            <span class="progress-text">45% complété</span>
+                            <div class="fleche">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.5 17.4167L17.4166 5.5M17.4166 5.5V16.94M17.4166 5.5H5.97667" stroke="#1A1A1A" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Science Section -->
-                <div class="course-section">
-                    <h3>🔬 Sciences</h3>
-                    <div class="course-cards">
-                        <div class="course-card" onclick="goToCourse('science-physics')">
-                            <div class="card-icon">⚛️</div>
-                            <h4>Physique</h4>
-                            <p>Forces et énergie</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 60%"></div>
-                            </div>
-                            <span class="progress-text">60% complété</span>
-                        </div>
-                        <div class="course-card" onclick="goToCourse('science-chemistry')">
-                            <div class="card-icon">🧪</div>
-                            <h4>Chimie</h4>
-                            <p>Molécules et réactions</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 30%"></div>
-                            </div>
-                            <span class="progress-text">30% complété</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Literature Section -->
-                <div class="course-section">
-                    <h3>📚 Littérature</h3>
-                    <div class="course-cards">
-                        <div class="course-card" onclick="goToCourse('lit-french')">
-                            <div class="card-icon">📖</div>
-                            <h4>Français</h4>
-                            <p>Grammaire et analyse</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 85%"></div>
-                            </div>
-                            <span class="progress-text">85% complété</span>
-                        </div>
-                        <div class="course-card" onclick="goToCourse('lit-english')">
-                            <div class="card-icon">🇬🇧</div>
-                            <h4>Anglais</h4>
-                            <p>Reading & Writing</p>
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 55%"></div>
-                            </div>
-                            <span class="progress-text">55% complété</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
 
         <!-- Bottom bar -->
         <div class="bottom-bar">
             <div class="nav-item active" onclick="goToHome()">
-                <span class="nav-icon">🏠</span>
+                <span class="nav-icon">
+                    <svg width="22" height="21" viewBox="0 0 22 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.3461 1.28713C10.5485 0.877108 11.1332 0.877108 11.3355 1.28713L13.9551 6.59497C14.0355 6.75779 14.1908 6.87064 14.3705 6.89675L20.228 7.7479C20.6805 7.81365 20.8612 8.36972 20.5338 8.68888L16.2952 12.8205C16.1652 12.9472 16.1059 13.1298 16.1366 13.3088L17.1371 19.1426C17.2144 19.5933 16.7414 19.937 16.3367 19.7242L11.0976 16.9698C10.9368 16.8853 10.7448 16.8853 10.5841 16.9698L5.34498 19.7242C4.94026 19.937 4.46724 19.5933 4.54454 19.1426L5.54513 13.3088C5.57582 13.1298 5.51649 12.9472 5.38647 12.8205L1.14791 8.68888C0.820488 8.36972 1.00117 7.81365 1.45366 7.7479L7.31119 6.89675C7.49088 6.87064 7.64621 6.75779 7.72657 6.59497L10.3461 1.28713Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.95929" stroke-linejoin="round"/>
+                    </svg>
+                </span>
                 <span class="nav-label">Accueil</span>
             </div>
             <div class="nav-item" onclick="goToCourses()">
-                <span class="nav-icon">📚</span>
+                <span class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7.10249 17.1961V17.1132M12.0619 17.1961V17.1132M12.0619 12.7048V12.6219M16.4703 12.7048V12.6219M3.79619 8.29636H19.2256M5.79047 1.95929V3.61264M17.0214 1.95929V3.61244M17.0214 3.61244H6.00039C4.17437 3.61244 2.69409 5.09272 2.69409 6.91874V17.9398C2.69409 19.7658 4.17437 21.2461 6.00039 21.2461H17.0214C18.8474 21.2461 20.3277 19.7658 20.3277 17.9398L20.3277 6.91874C20.3277 5.09272 18.8474 3.61244 17.0214 3.61244Z" stroke="#FAFAFA" stroke-width="1.95929" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
                 <span class="nav-label">Cours</span>
             </div>
             <div class="nav-item" onclick="goToQuiz()">
-                <span class="nav-icon">🧠</span>
+                <span class="nav-icon">
+                    <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19.6937 10.1574L18.0573 8.5221V4.51461C18.0573 3.89391 17.5494 3.38606 16.9287 3.38606H15.8002C15.1795 3.38606 14.6716 3.89391 14.6716 4.51461V5.1387L12.4145 2.88385C12.1064 2.59269 11.8243 2.25751 11.286 2.25751C10.7476 2.25751 10.4655 2.59269 10.1574 2.88385L2.87827 10.1574C2.52616 10.5242 2.25757 10.7916 2.25757 11.2859C2.25757 11.9213 2.7451 12.4145 3.38612 12.4145H4.51467V19.1858C4.51467 19.8065 5.02251 20.3143 5.64322 20.3143H7.90032C8.5236 20.3143 9.02887 19.8091 9.02887 19.1858V14.6716C9.02887 14.0509 9.53671 13.543 10.1574 13.543H12.4145C13.0352 13.543 13.5431 14.0509 13.5431 14.6716V19.1858C13.5431 19.8091 13.4841 20.3143 14.1073 20.3143H16.9287C17.5494 20.3143 18.0573 19.8065 18.0573 19.1858V12.4145H19.1858C19.8268 12.4145 20.3144 11.9213 20.3144 11.2859C20.3144 10.7916 20.0458 10.5242 19.6937 10.1574Z" stroke="#FAFAFA" stroke-width="1.88092" stroke-linejoin="round"/>
+                    </svg>
+                </span>
                 <span class="nav-label">Quiz</span>
             </div>
             <div class="nav-item" onclick="goToProfile()">
-                <span class="nav-icon">👤</span>
+                <span class="nav-icon">
+                    <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19.6937 10.1574L18.0573 8.5221V4.51461C18.0573 3.89391 17.5494 3.38606 16.9287 3.38606H15.8002C15.1795 3.38606 14.6716 3.89391 14.6716 4.51461V5.1387L12.4145 2.88385C12.1064 2.59269 11.8243 2.25751 11.286 2.25751C10.7476 2.25751 10.4655 2.59269 10.1574 2.88385L2.87827 10.1574C2.52616 10.5242 2.25757 10.7916 2.25757 11.2859C2.25757 11.9213 2.7451 12.4145 3.38612 12.4145H4.51467V19.1858C4.51467 19.8065 5.02251 20.3143 5.64322 20.3143H7.90032C8.5236 20.3143 9.02887 19.8091 9.02887 19.1858V14.6716C9.02887 14.0509 9.53671 13.543 10.1574 13.543H12.4145C13.0352 13.543 13.5431 14.0509 13.5431 14.6716V19.1858C13.5431 19.8091 13.4841 20.3143 14.1073 20.3143H16.9287C17.5494 20.3143 18.0573 19.8065 18.0573 19.1858V12.4145H19.1858C19.8268 12.4145 20.3144 11.9213 20.3144 11.2859C20.3144 10.7916 20.0458 10.5242 19.6937 10.1574Z" stroke="#FAFAFA" stroke-width="1.88092" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="nav-label">Profil</span>
+            </div>
+            <div class="nav-item" onclick="goToProfile()">
+                <span class="nav-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19.9845 21.161L19.9848 17.6346C19.985 15.6867 18.406 14.1075 16.4581 14.1075H7.05421C5.10662 14.1075 3.52772 15.6863 3.5275 17.6339L3.5271 21.161M15.2828 5.87852C15.2828 7.82628 13.7039 9.40524 11.7561 9.40524C9.80835 9.40524 8.22939 7.82628 8.22939 5.87852C8.22939 3.93077 9.80835 2.35181 11.7561 2.35181C13.7039 2.35181 15.2828 3.93077 15.2828 5.87852Z" stroke="#FAFAFA" stroke-width="1.95929" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M3.52734 21.1609H19.9852" stroke="#FAFAFA" stroke-width="1.95929" stroke-linecap="round"/>
+                    </svg>
+                </span>
                 <span class="nav-label">Profil</span>
             </div>
         </div>
     </div>
+
+
+    </div>
+
+    </div>
+
+    </div>
+
+</div>
 
     <script src="js/script.js"></script>
 </body>

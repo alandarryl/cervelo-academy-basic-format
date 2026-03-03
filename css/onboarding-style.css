@@ -1,0 +1,220 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* ONBOARDING */
+
+#onboarding{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: red; */
+}
+
+.slide{
+    background-color: #ffffff;
+    padding: 14px;
+    border-radius: 7px;
+
+    border-radius: 40px; /* Un arrondi plus prononcé fait plus "smartphone" *
+
+    /* L'ombre : décalage X, décalage Y, flou, étalement, couleur */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); 
+    
+    /* Optionnel : une petite bordure fine pour simuler le contour du verre */
+    border: 8px solid #1a1a1a;
+}
+
+/* .first-slide{
+    
+}
+
+.second-slide{
+    
+}
+
+.third-slide{
+    
+} */
+
+
+
+.first-slide .top-part{
+    background-color: #E5CBFF;
+}
+
+.second-slide .top-part,
+.second-slide .bottom-part{
+    background-color: #C8D5FF;
+}
+
+.third-slide .top-part,
+.third-slide .bottom-part{
+    background-color: #F2FAAA;
+}
+
+.top-part{
+    padding: 50px;
+    margin-bottom: 40px;
+    border-radius: 17px;
+    width: 400px;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.top-part .text{
+    margin-top: 100px;
+}
+
+
+.bottom-part{
+    background-color: #E5CBFF;
+    padding: 30px;
+    border-radius: 17px;
+    display: flex;
+    width: 400px;
+    height: 161px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bottom-part span{
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.bottom-part span:hover{
+    cursor: pointer;
+}
+
+.dot span{
+    border-radius: 50%;
+    background-color: #1A1A1A;
+    height: 7px;
+    width: 7px;
+    margin: 5px;
+    display: inline-block;
+}
+
+
+.first-slide .dot span:nth-child(2) {
+    background-color: #22222247;
+}
+.first-slide .dot span:nth-child(3) {
+    background-color: #22222247;
+}
+.second-slide .dot span:nth-child(3) {
+    background-color: #22222247;
+}
+
+.bottom-part a{
+    text-align: center;
+    background-color: #1A1A1A;
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    padding: 14px 40px 14px 40px;
+    min-width: 290px;
+    margin-bottom: 14px;
+}
+
+.bottom-part a:hover{
+    cursor: pointer;
+}
+
+/* image logo style */
+
+.logo-img{
+    width: 290px;
+}
+
+.first-slide .top-left-img{
+    position: absolute;
+    top: -70px;
+    left: -70px;
+    /* background-color: aqua; */
+}
+
+.first-slide .bottom-right-img{
+    position: absolute;
+    top: 320px;
+    left: 200px;
+    /* background-color: aqua; */
+}
+
+.second-slide .top-left-img{
+    position: absolute;
+    top: -20px;
+    left: 150px;
+    /* background-color: aqua; */
+}
+
+.third-slide .bottom-right-img{
+    position: absolute;
+    top: 320px;
+    left: 190px;
+    /* background-color: aqua; */
+}
+
+.logo-img img{
+    width: 100%;
+}
+
+
+/* --- MODIFICATIONS RESPONSIVE --- */
+
+.top-part, .bottom-part {
+    /* Au lieu de width fixe, on dit : prends 90% de l'écran, 
+       mais ne dépasse jamais 400px */
+    width: 90vw; 
+    max-width: 400px;
+}
+
+.top-part {
+    padding: 30px; /* Réduit un peu pour gagner de la place */
+    height: 60vh;  /* Hauteur relative à l'écran */
+    min-height: 400px;
+}
+
+.bottom-part {
+    height: auto; /* Laisse le contenu définir la hauteur */
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Ajustement du bouton pour qu'il ne soit pas plus large que son parent */
+.bottom-part a {
+    min-width: unset;
+    width: 100%;
+    max-width: 290px;
+}
+
+/* Media Query pour les tout petits écrans (iPhone SE, etc.) */
+@media (max-width: 380px) {
+    .top-part h1 {
+        font-size: 1.2rem;
+    }
+    .top-part {
+        padding: 20px;
+    }
+    /* On ajuste les images pour qu'elles ne sortent pas trop */
+    .first-slide .bottom-right-img {
+        left: 100px; 
+        top: 380px;
+    }
+}
+

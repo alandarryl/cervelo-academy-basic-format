@@ -1,0 +1,392 @@
+
+
+
+/* Quiz styles */
+.quiz-container {
+    min-height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+}
+
+.difficulty-selection {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.difficulty-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.difficulty-header h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.difficulty-header p {
+    color: #666;
+}
+
+.difficulty-options {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 350px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.difficulty-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.difficulty-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.difficulty-card.easy:hover {
+    border: 2px solid #10b981;
+}
+
+.difficulty-card.medium:hover {
+    border: 2px solid #f59e0b;
+}
+
+.difficulty-card.hard:hover {
+    border: 2px solid #ef4444;
+}
+
+.difficulty-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.difficulty-card h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.difficulty-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.difficulty-stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.quiz-questions {
+    flex: 1;
+    padding: 20px;
+    display: none;
+}
+
+.question-header {
+    margin-bottom: 30px;
+}
+
+.progress-info {
+    margin-bottom: 15px;
+}
+
+.question-counter {
+    font-weight: 600;
+    color: #333;
+}
+
+.question-header .progress-bar {
+    margin-top: 10px;
+    height: 8px;
+}
+
+.score-display {
+    text-align: right;
+    font-weight: 600;
+    color: #8B5CF6;
+}
+
+.question-content {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.question-text h3 {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.answer-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.answer-option:hover {
+    background: #e5e7eb;
+    transform: translateX(5px);
+}
+
+.answer-option.selected {
+    background: #ede9fe;
+    border-color: #8B5CF6;
+}
+
+.option-letter {
+    width: 30px;
+    height: 30px;
+    background: #8B5CF6;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.option-text {
+    flex: 1;
+    font-weight: 500;
+}
+
+.quiz-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.quiz-actions button {
+    flex: 1;
+}
+
+.quiz-completed {
+    flex: 1;
+    padding: 20px;
+    display: none;
+    text-align: center;
+}
+
+.completion-animation {
+    margin-bottom: 30px;
+}
+
+.brain-trophy {
+    font-size: 80px;
+    width: 250px;
+    margin-bottom: 20px;
+    animation: bounce 1s ease infinite;
+    /* background-color: red; */
+    position: relative;
+    left: 19%;
+}
+
+.brain-trophy img{
+    width: 100%;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.quiz-completed h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.final-score {
+    margin-bottom: 20px;
+}
+
+.score-number {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #8B5CF6;
+    display: block;
+}
+
+.score-label {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.performance-message {
+    font-size: 1.1rem;
+    color: #10b981;
+    font-weight: 600;
+}
+
+.quiz-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.quiz-stats .stat-item{
+    border: 5px solid #CFB9FF;
+    color: #CFB9FF;
+}
+
+.quiz-stats .stat-item:nth-child(2) {
+    border: 5px solid #6BDA77;
+}
+
+.quiz-stats .stat-item:nth-child(3) {
+    border: 5px solid #83E5EE;
+}
+
+
+.stat-item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666;
+}
+
+.completion-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.completion-actions button {
+    flex: 1;
+}
+
+
+/* RESET COMPLET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CENTRAGE DU TÉLÉPHONE SUR L'ORDI */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden; /* Empêche le scroll sur l'écran de l'ordi */
+}
+
+/* LE CHÂSSIS DU TÉLÉPHONE */
+.phone-wrapper {
+    width: 420px;
+    height: 850px;
+    background: white;
+    border: 14px solid #1a1a1a;
+    border-radius: 55px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LE NOTCH ÉPURÉ */
+/* .phone-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160px;
+    height: 30px;
+    background: #1a1a1a;
+    border-radius: 0 0 22px 22px;
+    z-index: 1000;
+} */
+
+/* BARRE DE STATUT (HEURE/ICONES) */
+.status-bar {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 1001;
+    color: #333;
+}
+
+/* CONTENEURS INTERNES (SCROLL CACHÉ) */
+.home-container, .login-container, .quiz-container, #onboarding {
+    flex: 1;
+    overflow-y: auto;
+    scrollbar-width: none; /* Firefox */
+    background: #f8f9fa;
+}
+
+.home-container::-webkit-scrollbar, 
+.login-container::-webkit-scrollbar, 
+.quiz-container::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+/* HOME INDICATOR (La petite barre en bas comme sur iPhone) */
+.phone-wrapper::before {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 5px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+
+
+
