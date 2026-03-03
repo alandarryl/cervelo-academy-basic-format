@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervelo - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="home-container">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <h2>Cervelo</h2>
+            </div>
+            <div class="top-bar-right">
+                <span class="notification-icon">🔔</span>
+                <div class="profile-mini">
+                    <img src="assets/images/profile-placeholder.png" alt="Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Main content -->
+        <div class="main-content">
+            <!-- Welcome section -->
+            <div class="welcome-section">
+                <h1>Bonjour, Étudiant!</h1>
+                <p>Prêt à entraîner ton cerveau aujourd'hui?</p>
+            </div>
+
+            <!-- AI Input Section -->
+            <div class="ai-input-section">
+                <h3>🤖 Analyse IA</h3>
+                <div class="file-input-container">
+                    <input type="file" id="ai-file-input" accept=".pdf,.doc,.docx,.txt" style="display: none;">
+                    <label for="ai-file-input" class="file-input-label">
+                        <div class="file-input-content">
+                            <span class="upload-icon">📁</span>
+                            <span class="upload-text">Clique ici pour uploader un fichier</span>
+                            <span class="upload-hint">PDF, DOC, TXT (max 10MB)</span>
+                        </div>
+                    </label>
+                </div>
+                <button class="btn-analyze" onclick="analyzeFile()">Analyser</button>
+            </div>
+
+            <!-- Courses sections -->
+            <div class="courses-container">
+                <!-- Mathematics Section -->
+                <div class="course-section">
+                    <h3>📐 Mathématiques</h3>
+                    <div class="course-cards">
+                        <div class="course-card" onclick="goToCourse('math-algebra')">
+                            <div class="card-icon">📊</div>
+                            <h4>Algèbre</h4>
+                            <p>Équations et fonctions</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                            <span class="progress-text">75% complété</span>
+                        </div>
+                        <div class="course-card" onclick="goToCourse('math-geometry')">
+                            <div class="card-icon">📐</div>
+                            <h4>Géométrie</h4>
+                            <p>Formes et espaces</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 45%"></div>
+                            </div>
+                            <span class="progress-text">45% complété</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Science Section -->
+                <div class="course-section">
+                    <h3>🔬 Sciences</h3>
+                    <div class="course-cards">
+                        <div class="course-card" onclick="goToCourse('science-physics')">
+                            <div class="card-icon">⚛️</div>
+                            <h4>Physique</h4>
+                            <p>Forces et énergie</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 60%"></div>
+                            </div>
+                            <span class="progress-text">60% complété</span>
+                        </div>
+                        <div class="course-card" onclick="goToCourse('science-chemistry')">
+                            <div class="card-icon">🧪</div>
+                            <h4>Chimie</h4>
+                            <p>Molécules et réactions</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 30%"></div>
+                            </div>
+                            <span class="progress-text">30% complété</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Literature Section -->
+                <div class="course-section">
+                    <h3>📚 Littérature</h3>
+                    <div class="course-cards">
+                        <div class="course-card" onclick="goToCourse('lit-french')">
+                            <div class="card-icon">📖</div>
+                            <h4>Français</h4>
+                            <p>Grammaire et analyse</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                            <span class="progress-text">85% complété</span>
+                        </div>
+                        <div class="course-card" onclick="goToCourse('lit-english')">
+                            <div class="card-icon">🇬🇧</div>
+                            <h4>Anglais</h4>
+                            <p>Reading & Writing</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 55%"></div>
+                            </div>
+                            <span class="progress-text">55% complété</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="bottom-bar">
+            <div class="nav-item active" onclick="goToHome()">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Accueil</span>
+            </div>
+            <div class="nav-item" onclick="goToCourses()">
+                <span class="nav-icon">📚</span>
+                <span class="nav-label">Cours</span>
+            </div>
+            <div class="nav-item" onclick="goToQuiz()">
+                <span class="nav-icon">🧠</span>
+                <span class="nav-label">Quiz</span>
+            </div>
+            <div class="nav-item" onclick="goToProfile()">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Profil</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

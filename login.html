@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervelo - Connexion</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Status bar -->
+        <div class="status-bar">
+            <span class="time">9:41</span>
+            <div class="status-icons">
+                <span>📶</span>
+                <span>📶</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Header section with brain illustration -->
+        <div class="login-header">
+            <div class="brain-illustration">
+                <img src="assets/images/brain-boxing.png" alt="Cerveau boxeur" class="brain-img">
+            </div>
+            <h1>Se connecter</h1>
+            <p>Retrouve ta progression</p>
+        </div>
+
+        <!-- Login form -->
+        <div class="login-form">
+            <div class="form-group">
+                <input type="email" id="email" placeholder="School Email" required>
+            </div>
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            
+            <div class="form-links">
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+
+            <button class="btn-login" onclick="login()">Log in</button>
+
+            <div class="signup-link">
+                <span>No account yet? </span>
+                <a href="#" onclick="showSignup()">Create one</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

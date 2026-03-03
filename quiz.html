@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervelo - Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <button class="back-btn" onclick="goBack()">←</button>
+                <h2>Quiz</h2>
+            </div>
+            <div class="top-bar-right">
+                <span class="timer">⏱️ 00:00</span>
+            </div>
+        </div>
+
+        <!-- Difficulty selection -->
+        <div class="difficulty-selection" id="difficulty-selection">
+            <div class="difficulty-header">
+                <h1>Choisis ta difficulté</h1>
+                <p>Teste tes connaissances à ton rythme</p>
+            </div>
+
+            <div class="difficulty-options">
+                <div class="difficulty-card easy" onclick="startQuiz('easy')">
+                    <div class="difficulty-icon">😊</div>
+                    <h3>Facile</h3>
+                    <p>Questions simples pour commencer</p>
+                    <div class="difficulty-stats">
+                        <span>10 questions</span>
+                        <span>⏱️ 5 min</span>
+                    </div>
+                </div>
+
+                <div class="difficulty-card medium" onclick="startQuiz('medium')">
+                    <div class="difficulty-icon">🤔</div>
+                    <h3>Moyen</h3>
+                    <p>Un bon défi pour progresser</p>
+                    <div class="difficulty-stats">
+                        <span>15 questions</span>
+                        <span>⏱️ 10 min</span>
+                    </div>
+                </div>
+
+                <div class="difficulty-card hard" onclick="startQuiz('hard')">
+                    <div class="difficulty-icon">🔥</div>
+                    <h3>Difficile</h3>
+                    <p>Pour les champions du cerveau!</p>
+                    <div class="difficulty-stats">
+                        <span>20 questions</span>
+                        <span>⏱️ 15 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz questions -->
+        <div class="quiz-questions" id="quiz-questions" style="display: none;">
+            <div class="question-header">
+                <div class="progress-info">
+                    <span class="question-counter">Question <span id="current-question">1</span> / <span id="total-questions">10</span></span>
+                    <div class="progress-bar">
+                        <div class="progress" id="quiz-progress" style="width: 10%"></div>
+                    </div>
+                </div>
+                <div class="score-display">
+                    <span>Score: <span id="current-score">0</span></span>
+                </div>
+            </div>
+
+            <div class="question-content">
+                <div class="question-text">
+                    <h3 id="question-text">Résolvez l'équation: 2x + 5 = 15</h3>
+                </div>
+
+                <div class="answer-options" id="answer-options">
+                    <div class="answer-option" onclick="selectAnswer(0)">
+                        <span class="option-letter">A</span>
+                        <span class="option-text">x = 5</span>
+                    </div>
+                    <div class="answer-option" onclick="selectAnswer(1)">
+                        <span class="option-letter">B</span>
+                        <span class="option-text">x = 10</span>
+                    </div>
+                    <div class="answer-option" onclick="selectAnswer(2)">
+                        <span class="option-letter">C</span>
+                        <span class="option-text">x = 7.5</span>
+                    </div>
+                    <div class="answer-option" onclick="selectAnswer(3)">
+                        <span class="option-letter">D</span>
+                        <span class="option-text">x = 3</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-actions">
+                <button class="btn-secondary" onclick="skipQuestion()">Passer</button>
+                <button class="btn-primary" onclick="submitAnswer()" id="submit-btn" disabled>Valider</button>
+            </div>
+        </div>
+
+        <!-- Quiz completed -->
+        <div class="quiz-completed" id="quiz-completed" style="display: none;">
+            <div class="completion-animation">
+                <div class="brain-trophy">🏆</div>
+                <h1>Quiz terminé!</h1>
+                <div class="final-score">
+                    <span class="score-number" id="final-score">85%</span>
+                    <span class="score-label">Score final</span>
+                </div>
+                <div class="performance-message" id="performance-message">
+                    Excellent travail! Continue comme ça!
+                </div>
+            </div>
+
+            <div class="quiz-stats">
+                <div class="stat-item">
+                    <span class="stat-value" id="correct-answers">17</span>
+                    <span class="stat-label">Réponses correctes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="time-taken">8:42</span>
+                    <span class="stat-label">Temps total</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="accuracy">85%</span>
+                    <span class="stat-label">Précision</span>
+                </div>
+            </div>
+
+            <div class="completion-actions">
+                <button class="btn-secondary" onclick="reviewAnswers()">Voir les réponses</button>
+                <button class="btn-primary" onclick="goToResults()">Voir les résultats</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

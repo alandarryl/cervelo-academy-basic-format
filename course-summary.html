@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervelo - Résumé du cours</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="course-summary-container">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <button class="back-btn" onclick="goBack()">←</button>
+                <h2>Résumé du cours</h2>
+            </div>
+            <div class="top-bar-right">
+                <button class="bookmark-btn" onclick="toggleBookmark()">🔖</button>
+            </div>
+        </div>
+
+        <!-- Course header -->
+        <div class="course-header">
+            <div class="course-icon">📊</div>
+            <h1>Algèbre - Équations linéaires</h1>
+            <div class="course-meta">
+                <span class="difficulty">⭐⭐☆ Moyen</span>
+                <span class="duration">⏱️ 45 min</span>
+            </div>
+        </div>
+
+        <!-- Summary content -->
+        <div class="summary-content">
+            <div class="summary-section">
+                <h3>📋 Objectifs</h3>
+                <ul>
+                    <li>Comprendre la structure des équations linéaires</li>
+                    <li>Résoudre des équations à une inconnue</li>
+                    <li>Appliquer les méthodes de résolution</li>
+                </ul>
+            </div>
+
+            <div class="summary-section">
+                <h3>📝 Points clés</h3>
+                <div class="key-points">
+                    <div class="point-card">
+                        <h4>1. Forme standard</h4>
+                        <p>ax + b = 0 où a ≠ 0</p>
+                        <div class="example">
+                            <strong>Exemple:</strong> 2x + 3 = 0
+                        </div>
+                    </div>
+                    
+                    <div class="point-card">
+                        <h4>2. Méthode de résolution</h4>
+                        <p>Isoler x en déplaçant les termes</p>
+                        <div class="example">
+                            <strong>Exemple:</strong> 2x = -3 → x = -3/2
+                        </div>
+                    </div>
+                    
+                    <div class="point-card">
+                        <h4>3. Vérification</h4>
+                        <p>Remplacer x par la valeur trouvée</p>
+                        <div class="example">
+                            <strong>Exemple:</strong> 2(-3/2) + 3 = -3 + 3 = 0 ✓
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="summary-section">
+                <h3>💡 Conseils</h3>
+                <div class="tips">
+                    <div class="tip">
+                        <span class="tip-icon">✅</span>
+                        <p>Toujours vérifier ta solution en remplaçant x</p>
+                    </div>
+                    <div class="tip">
+                        <span class="tip-icon">✅</span>
+                        <p>Regroupe les termes semblables avant de résoudre</p>
+                    </div>
+                    <div class="tip">
+                        <span class="tip-icon">✅</span>
+                        <p>Fais attention aux signes lors des déplacements</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="summary-section">
+                <h3>📚 Ressources complémentaires</h3>
+                <div class="resources">
+                    <div class="resource-card">
+                        <span class="resource-icon">🎥</span>
+                        <div class="resource-info">
+                            <h4>Vidéo explicative</h4>
+                            <p>15 min - Résolution pas à pas</p>
+                        </div>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">📝</span>
+                        <div class="resource-info">
+                            <h4>Exercices pratiques</h4>
+                            <p>10 problèmes avec corrigés</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action buttons -->
+        <div class="action-buttons">
+            <button class="btn-secondary" onclick="goBack()">Retour</button>
+            <button class="btn-primary" onclick="startQuiz()">Commencer le quiz</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

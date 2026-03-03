@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervelo - Résultats</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="results-container">
+        <!-- Top bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <button class="back-btn" onclick="goBack()">←</button>
+                <h2>Résultats</h2>
+            </div>
+            <div class="top-bar-right">
+                <button class="share-btn" onclick="shareResults()">📤</button>
+            </div>
+        </div>
+
+        <!-- Main results -->
+        <div class="results-main">
+            <!-- Score overview -->
+            <div class="score-overview">
+                <div class="score-circle">
+                    <div class="score-percentage" id="score-percentage">85%</div>
+                    <div class="score-label">Score global</div>
+                </div>
+                <div class="score-details">
+                    <h1>Excellent travail!</h1>
+                    <p>Tu maîtrises bien les équations linéaires</p>
+                    <div class="achievement-badges">
+                        <span class="badge">🎯 Précis</span>
+                        <span class="badge">⚡ Rapide</span>
+                        <span class="badge">🧠 Malin</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="statistics-section">
+                <h3>📊 Statistiques détaillées</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-value" id="correct-count">17</div>
+                        <div class="stat-label">Réponses correctes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">❌</div>
+                        <div class="stat-value" id="incorrect-count">3</div>
+                        <div class="stat-label">Réponses incorrectes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-value" id="time-spent">8:42</div>
+                        <div class="stat-label">Temps total</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-value" id="accuracy-rate">85%</div>
+                        <div class="stat-label">Précision</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress chart -->
+            <div class="progress-section">
+                <h3>📈 Ta progression</h3>
+                <div class="progress-chart">
+                    <div class="chart-container">
+                        <div class="chart-bars">
+                            <div class="bar-group">
+                                <div class="bar" style="height: 60%">
+                                    <span class="bar-label">Quiz 1</span>
+                                    <span class="bar-value">60%</span>
+                                </div>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar" style="height: 75%">
+                                    <span class="bar-label">Quiz 2</span>
+                                    <span class="bar-value">75%</span>
+                                </div>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar current" style="height: 85%">
+                                    <span class="bar-label">Quiz 3</span>
+                                    <span class="bar-value">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-summary">
+                    <p>🎉 Amélioration de <strong>+25%</strong> depuis ton premier quiz!</p>
+                </div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="recommendations-section">
+                <h3>💡 Recommandations</h3>
+                <div class="recommendations">
+                    <div class="recommendation-card">
+                        <div class="rec-icon">📚</div>
+                        <div class="rec-content">
+                            <h4>Réviser les fractions</h4>
+                            <p>Quelques erreurs sur les calculs fractionnaires</p>
+                            <button class="btn-rec" onclick="goToLesson('fractions')">Voir la leçon</button>
+                        </div>
+                    </div>
+                    <div class="recommendation-card">
+                        <div class="rec-icon">🎯</div>
+                        <div class="rec-content">
+                            <h4>Essayer le niveau difficile</h4>
+                            <p>Tu es prêt pour plus de défis!</p>
+                            <button class="btn-rec" onclick="startDifficultQuiz()">Commencer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent activity -->
+            <div class="recent-activity">
+                <h3>🕐 Activité récente</h3>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon">🧠</div>
+                        <div class="activity-details">
+                            <span class="activity-title">Quiz Algèbre - Moyen</span>
+                            <span class="activity-time">Il y a 2 heures</span>
+                        </div>
+                        <span class="activity-score">85%</span>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">📖</div>
+                        <div class="activity-details">
+                            <span class="activity-title">Leçon Équations</span>
+                            <span class="activity-time">Hier</span>
+                        </div>
+                        <span class="activity-score">✅</span>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🧠</div>
+                        <div class="activity-details">
+                            <span class="activity-title">Quiz Géométrie - Facile</span>
+                            <span class="activity-time">Il y a 2 jours</span>
+                        </div>
+                        <span class="activity-score">92%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action buttons -->
+        <div class="action-buttons">
+            <button class="btn-secondary" onclick="goToHome()">Accueil</button>
+            <button class="btn-primary" onclick="startNewQuiz()">Nouveau quiz</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
